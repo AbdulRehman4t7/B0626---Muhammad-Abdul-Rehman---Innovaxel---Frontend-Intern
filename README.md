@@ -14,6 +14,22 @@ A clean, professional single-page application for tracking personal expenses bui
 ✅ **localStorage Persistence** - All data saved locally in your browser  
 ✅ **Responsive Design** - Works beautifully on mobile and desktop  
 
+
+## 📸 Outputs
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/89c1d41d-fdb9-4c14-b35a-fc00865d2f67" alt="Example 1" width="48%"/>
+  <img src="https://github.com/user-attachments/assets/8357be03-6613-4c5c-aaca-b3d8b4a80352" alt="Example 2" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ca4db58f-ebdc-4341-a3ab-406d8f0c35a0" alt="Example 3" width="48%"/>
+  <img src="https://github.com/user-attachments/assets/501ebc1b-04e1-4698-8022-0ef0484e41be" alt="Example 4" width="48%"/>
+</p>
+
+
+
+
 ## Tech Stack
 
 - **Next.js 14** (App Router)
